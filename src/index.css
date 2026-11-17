@@ -62,6 +62,14 @@ input:disabled { background: #eef2f1; color: var(--muted); }
   background: var(--teal-soft); color: var(--teal); font-weight: 800; }
 .navbar .btn { padding: .5rem .9rem; }
 
+/* Navbar pública */
+.navbar { z-index: 50; }
+.navbar-links { display: flex; gap: 1.4rem; }
+.navbar-links a { color: var(--text); font-size: .9rem; font-weight: 500; }
+.navbar-links a:hover { color: var(--teal); }
+@media (max-width: 1000px) { .navbar-links { display: none; } }
+@media (max-width: 480px) { .navbar-cta { display: none; } }
+
 /* Dashboard */
 .container { max-width: 1100px; margin: 0 auto; padding: 1.5rem; }
 .container.narrow { max-width: 560px; }
